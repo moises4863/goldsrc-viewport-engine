@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "goldsrc_viewport_engine"
+version = "1.0.0"
+name = "GoldSrc Viewport Engine"
+tagline = "Real-time retro studio-model viewport rendering"
+maintainer = "Otakku"
+type = "add-on"
+tags = ["Render"]
+blender_version_min = "4.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
